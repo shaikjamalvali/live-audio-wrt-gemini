@@ -1,0 +1,17 @@
+model_name: base.en
+quantization_type: float32
+device_type: cpu
+show_clipboard_window: true
+curate_transcription: true
+supported_quantizations:
+  cpu:
+  - float32
+  cuda: []
+assistant_mode_enabled: true
+ai_provider: gemini
+ai_api_key: AIzaSyC4axOswh1ey3lO6kwDKWoVnwIRMd5m6Ao
+ai_model: gemini-2.0-flash-exp
+web_search_enabled: true
+tts_rate: 175
+tts_volume: 0.9
+tts_voice_id: null
